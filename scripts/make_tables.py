@@ -336,11 +336,10 @@ def table2() -> list[Path]:
     caption = (
         "Decomposition of the worst-off user's shortfall on the Corning Canal. "
         "$1-L$ is the shortfall of B4 at its verified level and, before rounding, equals the "
-        f"sum of the next three columns to within {tiny(ADDS_UP)}. The first two columns "
-        "follow from the four-part decomposition and sum "
-        f"to $\\beta(1-s)$, "
-        f"$\\beta={slope:.7f}$, and give the water balance $(1-s)\\,\\omega$, "
-        f"$\\omega={balance:.7f}$, and the contribution of the filter and the block grid; "
+        f"sum of the next three columns to within {tiny(ADDS_UP)}. The columns of the water "
+        "balance, $(1-s)\\,\\omega$ with "
+        f"$\\omega={balance:.7f}$, and of the filter and the block grid follow from the "
+        f"four-part decomposition and sum to $\\beta(1-s)$, $\\beta={slope:.7f}$; "
         "$U-L$ bounds the joint contribution of the canal and the control law."
     )
     converse = bracket(REFERENCE, gaps)
