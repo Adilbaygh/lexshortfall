@@ -5,7 +5,7 @@
     "settle_margin_steps": 120,
     "steps_per_block": 15
   },
-  "git_commit": "0b300af908920f9f000b0d4fdd56d357f41f7251",
+  "git_commit": "3f4c5121d9fa946a3cca8b91ae53c3244ac7856b",
   "package_version": "1.0.0",
   "packages": {
     "highspy": "not installed",
@@ -26,7 +26,7 @@
     "implementation": "CPython",
     "version": "3.13.5"
   },
-  "recorded_utc": "2026-12-08T20:45:05Z",
+  "recorded_utc": "2026-12-10T21:56:21Z",
   "solver": {
     "eps_feas": 1e-09,
     "eps_sat": 1e-06,
