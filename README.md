@@ -240,8 +240,10 @@ The machine-readable form is `CITATION.cff`. In prose:
 > Kudaybergenov, A. (2026). *LexShortfall: decomposing the worst-off
 > user's water shortfall in an automated irrigation canal by linear programming*
 > (Version 1.0.0) [Computer software]. Zenodo.
+> https://doi.org/10.5281/zenodo.25072847
 
-The DOI is added here and in `CITATION.cff` when the archive is deposited. The
+The DOI `10.5281/zenodo.25072847` is reserved on Zenodo and resolves once the record is
+published; `CITATION.cff` carries the same DOI. The
 archived file is built with `git archive` from the release tag. Its MD5
 checksum is published beside the file on Zenodo and in this README, in the
 commit that follows the tag:

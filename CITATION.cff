@@ -2,9 +2,15 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 title: "LexShortfall: decomposing the worst-off user's water shortfall in an automated irrigation canal by linear programming"
 type: software
-# The first release of this package. Its release date and its DOI are added
-# when it is deposited on Zenodo.
+# The first release of this package. The DOI was reserved on Zenodo on
+# 2026-12-10 and resolves once the record is published; the release date is
+# added then.
 version: "1.0.0"
+doi: "10.5281/zenodo.25072847"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25072847"
+    description: "Zenodo archive of version 1.0.0"
 abstract: >-
   A reproducibility package for a study of fair water sharing on an
   automated irrigation canal. Fairness is measured on the volume a user
