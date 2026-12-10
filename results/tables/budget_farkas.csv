@@ -1,0 +1,51 @@
+percent,claim,found,minimal,size,source_rows_outside,families,indispensable
+95,not_all_filled,1,1,16,2,C8:8 request:8,C8
+95,not_all_filled_order_only,1,1,16,2,C8:8 request:8,C8
+90,not_all_filled,1,1,16,2,C8:8 request:8,C8
+90,not_all_filled_order_only,1,1,16,2,C8:8 request:8,C8
+85,not_all_filled,1,1,16,2,C8:8 request:8,C8
+85,not_all_filled_order_only,1,1,16,2,C8:8 request:8,C8
+80,not_all_filled,1,1,16,2,C8:8 request:8,C8
+80,not_all_filled_order_only,1,1,16,2,C8:8 request:8,C8
+75,not_all_filled,1,1,16,2,C8:8 request:8,C8
+75,not_all_filled_order_only,1,1,16,2,C8:8 request:8,C8
+70,not_all_filled,1,1,16,2,C8:8 request:8,C8
+70,not_all_filled_order_only,1,1,16,2,C8:8 request:8,C8
+65,not_all_filled,1,1,16,2,C8:8 request:8,C8
+65,not_all_filled_order_only,1,1,16,2,C8:8 request:8,C8
+60,not_all_filled,1,1,16,2,C8:8 request:8,C8
+60,not_all_filled_order_only,1,1,16,2,C8:8 request:8,C8
+55,not_all_filled,1,1,16,2,C8:8 request:8,C8
+55,not_all_filled_order_only,1,1,16,2,C8:8 request:8,C8
+50,never_filled:corning-3-user:full,1,1,58,0,C2:26 C5':4 C8:6 request:1,C5' C8
+50,never_filled:corning-3-user:order_only,0,0,,,,
+50,not_all_filled,1,1,16,2,C8:8 request:8,C8
+50,not_all_filled_order_only,1,1,16,2,C8:8 request:8,C8
+45,never_filled:corning-1-user:full,1,1,58,0,C2:24 C5':4 C8:6 request:1,C5' C8
+45,never_filled:corning-1-user:order_only,0,0,,,,
+45,never_filled:corning-2-user:full,1,1,58,0,C2:24 C5':4 C8:6 request:1,C5' C8
+45,never_filled:corning-2-user:order_only,0,0,,,,
+45,never_filled:corning-3-user:full,1,1,58,1,C2:26 C5':4 C8:7 request:1,C5' C8
+45,never_filled:corning-3-user:order_only,0,0,,,,
+45,not_all_filled,1,1,16,2,C8:8 request:8,C8
+45,not_all_filled_order_only,1,1,16,2,C8:8 request:8,C8
+40,never_filled:corning-1-user:full,1,1,58,1,C2:25 C5':4 C8:6 request:1,C5' C8
+40,never_filled:corning-1-user:order_only,0,0,,,,
+40,never_filled:corning-2-user:full,1,1,58,1,C2:26 C5':4 C8:6 request:1,C5' C8
+40,never_filled:corning-2-user:order_only,0,0,,,,
+40,never_filled:corning-3-user:full,1,1,58,1,C2:25 C5':5 C8:7 request:1,C5' C8
+40,never_filled:corning-3-user:order_only,0,0,,,,
+40,not_all_filled,1,1,16,2,C8:8 request:8,C8
+40,not_all_filled_order_only,1,1,16,2,C8:8 request:8,C8
+35,never_filled:corning-1-user:full,1,1,58,1,C2:25 C5':4 C8:6 request:1,C5' C8
+35,never_filled:corning-1-user:order_only,0,0,,,,
+35,never_filled:corning-2-user:full,1,1,58,1,C2:25 C5':4 C8:6 request:1,C5' C8
+35,never_filled:corning-2-user:order_only,0,0,,,,
+35,never_filled:corning-3-user:full,1,1,58,1,C2:24 C5':4 C8:7 request:1,C5' C8
+35,never_filled:corning-3-user:order_only,0,0,,,,
+35,never_filled:corning-4-user:full,1,1,58,0,C2:23 C5':3 C8:5 request:1,C2 C5' C8
+35,never_filled:corning-4-user:order_only,0,0,,,,
+35,not_all_filled,1,1,16,2,C8:8 request:8,C8
+35,not_all_filled_order_only,1,1,16,2,C8:8 request:8,C8
+30,no_schedule,1,1,57,0,C2:30 C5':3 C8:5,C5' C8
+30,no_schedule_order_only,0,0,,,,

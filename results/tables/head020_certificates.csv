@@ -1,0 +1,16 @@
+percent,fulfilled,short,worst_user,worst_ratio,impossible,binding,digest
+100,1,0,corning-2-user,1,,,49668434d3d8e342929f050dae9aad91d592bf5deb88d501fa83b1da5f2e22c7
+95,0,8,corning-1-user,0.9800708369,,C8 source availability,24e48d33b4987d2f6237440c21d8d2156fc33b6cc47a46b6b335b24147c311e8
+90,0,8,corning-1-user,0.9601416738,,C8 source availability,efbe5210c09081467103cfdb43d47e03ba1c43266d12f458e6e039b299172f48
+85,0,8,corning-8-user,0.9402125107,,C8 source availability,147be86e9f314b81685c2b49784eff7ee48c9aaf82e4d57b1e3c2610834a068c
+80,0,8,corning-2-user,0.9202833477,,C8 source availability,67bb838e774ee7d411de3c4500140fd6912636fbb2eba9e467922d115fbb2ff1
+75,0,8,corning-6-user,0.9003541846,,C8 source availability,405dea3e41fbea1299d0de850879da64f2cee0fea0bd1f7d4d82076140758e96
+70,0,8,corning-3-user,0.8804250215,,C8 source availability,373ed3e3f50d0343037d3127b55f35ae494f40619085b665cf36832de9196507
+65,0,8,corning-4-user,0.8604958584,,C8 source availability,ef7be4423c79c3160c3572f282dad18cf044f24e03a026c20683c36618ce1569
+60,0,8,corning-4-user,0.8405666953,,C8 source availability,19ba30d6c27e7681ba93e14146e8f27acb7bf6d53cbb94b6ac8bed53547dd7cb
+55,0,8,corning-5-user,0.8206375322,,C8 source availability,1545b821544934dfa2fda27b7bf1e56fcdfccdcdc2c138f358f5a7cb857761ed
+50,0,8,corning-4-user,0.7873283503,corning-3-user,C8 source availability,8d48e3c454288ab8ccfd469d3c45f29a4289266d21a4622cb91ac07d5e19b20c
+45,0,8,corning-1-user,0.7502002443,corning-1-user corning-2-user corning-3-user,C8 source availability,1a33a5ee524eeb5d205eb22ec0821ceb35a2e5c74c894a41416f5cd462058eba
+40,0,8,corning-2-user,0.7122089411,corning-1-user corning-2-user corning-3-user,C8 source availability,3791bf2027b4d032451d5fb748ed6f11492114582931a9ddc3557d3783443d9b
+35,0,7,corning-2-user,0.6530774349,corning-1-user corning-2-user corning-3-user corning-4-user,C8 source availability,63680b9c3a361695c5881a934a0b3532573734d48298e1d8c24d87a869936e1b
+30,0,8,,,,C2 delivered flow non-negative C8 source availability,5b16fca7ab44df4a3e1f7d9dd7969741a9c66f42e3de8d42f936c23ea6af4cec

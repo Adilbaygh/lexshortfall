@@ -1,0 +1,16 @@
+percent,fulfilled,short,worst_user,worst_ratio,impossible,binding,digest
+100,1,0,corning-3-user,1,,,3a632b4beab894f0639793b8d7326c7602a3547e29941c98e71b77df4446829c
+95,0,8,corning-1-user,0.9800708369,,C8 source availability,34c2d8261396de6120d93f38a8e15597605a79c213ce9b214360ac960c3cbe1c
+90,0,8,corning-1-user,0.9601416738,,C8 source availability,05027978f66992c1e72803fcd144923d089631f456a245f5f0beda1e67a0a8a5
+85,0,8,corning-3-user,0.9402125107,,C8 source availability,02a94db18a9068331bf62830fadb7c11a17c90bd02db229e1ce5c18afb2fd345
+80,0,8,corning-2-user,0.9202833477,,C8 source availability,f268d6f724387678feecb9c8fbe3ddbdac44fbaebf206efd843d6dedee5da6e7
+75,0,8,corning-1-user,0.9003541846,,C8 source availability,c245b03f34b3bc36c24f227e6ba9494d43b2233ab38fb59049a010d91adb8486
+70,0,8,corning-1-user,0.8804250215,,C8 source availability,ffd58cc784f22da7d4fb4f7bdaca19d8d69e5a7ba4401768b719ede2155786a8
+65,0,8,corning-5-user,0.8604958584,,C8 source availability,c2bad4bf706bf4ff2d152c7456c1cfa9deeaa990db33db71b6d42730f034512b
+60,0,8,corning-6-user,0.8405666953,,C8 source availability,00bcca0ebeab06c104d4308d29942e4c78ab156390f09a8ef5e6f61d45ed8fd8
+55,0,8,corning-3-user,0.8206375322,,C8 source availability,6f3171de62332b3a57f3e3a0444f35f492625867a433e5f3210497ab1a194392
+50,0,8,corning-4-user,0.8007083692,,C8 source availability,570945faca0f8b4b18ab15648546f4508db93651073920dc0fd33e9c7fca610a
+45,0,8,corning-2-user,0.7656861749,corning-3-user,C8 source availability,47e99bf33575348ea9a9e45c60cfa54ca83a1173172c2534f07438cfe1498ddd
+40,0,8,corning-2-user,0.7260002156,corning-1-user corning-2-user corning-3-user,C8 source availability,3500e040f475cf9b34c0abfee2c99fe97137003a3b36761c102419e07ad7c07b
+35,0,8,corning-6-user,0.6787612831,corning-1-user corning-2-user corning-3-user,C8 source availability,b4c05ad4049c10e628500603e127eea6f78447346927b6af0b7c075b28b0bdaf
+30,0,8,,,,C2 delivered flow non-negative C8 source availability,ce3e7b8d5bf1a0cb9758a31022eb91252e4c32e32cd3e6dee6c688d8fa44392f

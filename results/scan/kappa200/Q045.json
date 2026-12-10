@@ -1,0 +1,990 @@
+{
+  "announce_block": 1,
+  "band_tolerance_m": 0.15,
+  "blocks": 8,
+  "bound_method": "highs",
+  "bound_time_limit_s": null,
+  "bound_tolerance": null,
+  "cap_scale": 1.0,
+  "certificate": {
+    "binding": [
+      {
+        "active_rows": 20,
+        "family": "C2 delivered flow non-negative",
+        "largest_price": 0.017008587482010604,
+        "unit": "m^3/s"
+      },
+      {
+        "active_rows": 2,
+        "family": "C5 gate flow inside the reach's conveyance",
+        "largest_price": 0.00037237871265195094,
+        "unit": "m^3/s"
+      },
+      {
+        "active_rows": 2,
+        "family": "C5' command inside the linear model's range",
+        "largest_price": 0.0035704236673132763,
+        "unit": "m^3/s"
+      },
+      {
+        "active_rows": 7,
+        "family": "C8 source availability",
+        "largest_price": 0.11826411162116575,
+        "unit": "m^3/s"
+      }
+    ],
+    "ceilings": {
+      "corning-1-user": 1.0,
+      "corning-2-user": 1.0,
+      "corning-3-user": 0.9431166090616346,
+      "corning-4-user": 1.0,
+      "corning-5-user": 1.0,
+      "corning-6-user": 1.0,
+      "corning-7-user": 1.0,
+      "corning-8-user": 1.0
+    },
+    "digest": "47e99bf33575348ea9a9e45c60cfa54ca83a1173172c2534f07438cfe1498ddd",
+    "fulfilled": false,
+    "impossible_users": [
+      "corning-3-user"
+    ],
+    "ratios": {
+      "corning-1-user": 0.7656861748702253,
+      "corning-2-user": 0.7656861748702252,
+      "corning-3-user": 0.7656861748702253,
+      "corning-4-user": 0.7656861748702254,
+      "corning-5-user": 0.7656861748702253,
+      "corning-6-user": 0.7656861748702253,
+      "corning-7-user": 0.7656861748702253,
+      "corning-8-user": 0.8378702371520493
+    },
+    "relaxation": {
+      "binding_families": [
+        "C8 source availability"
+      ],
+      "cost": 0.43337449903264813,
+      "feasible": true,
+      "slacks": {
+        "C2 delivered flow non-negative": 0.0,
+        "C3 volume budget": 0.0,
+        "C5 gate flow inside the reach's conveyance": 0.0,
+        "C5' command inside the linear model's range": 0.0,
+        "C6 gate travel rate": 0.0,
+        "C7 level inside its band": 0.0,
+        "C8 source availability": 4.767119489359129,
+        "C9 pool storage between empty and full": 0.0,
+        "C9' storage agrees with the level": 0.0
+      },
+      "units": {
+        "C2 delivered flow non-negative": "m^3/s",
+        "C3 volume budget": "m^3",
+        "C5 gate flow inside the reach's conveyance": "m^3/s",
+        "C5' command inside the linear model's range": "m^3/s",
+        "C6 gate travel rate": "m^3/s per step",
+        "C7 level inside its band": "m",
+        "C8 source availability": "m^3/s",
+        "C9 pool storage between empty and full": "m^3",
+        "C9' storage agrees with the level": "m^3"
+      }
+    },
+    "report": "Delivery certificate for one-per-gate [47e99bf33575]\nNOT FILLED: 8 of 8 orders. Worst is corning-2-user at 0.7657 of its demand (5314 m^3 short).\nNo allocation decision could have filled: corning-3-user (ceiling 0.9431) - the limit is in the canal, not in the sharing.\nIn the way, by what a unit of it is worth:\n  C2 delivered flow non-negative: 20 active, largest price 0.0170086 per m^3/s\n  C5 gate flow inside the reach's conveyance: 2 active, largest price 0.000372379 per m^3/s\n  C5' command inside the linear model's range: 2 active, largest price 0.00357042 per m^3/s\n  C8 source availability: 7 active, largest price 0.118264 per m^3/s\nEverybody could be filled if these gave together: C8 source availability +4.767 m^3/s.",
+    "saturated": [
+      [
+        "corning-7-user",
+        "corning-6-user",
+        "corning-5-user",
+        "corning-4-user",
+        "corning-3-user",
+        "corning-2-user",
+        "corning-1-user"
+      ],
+      [
+        "corning-8-user"
+      ]
+    ],
+    "seconds": 12.531,
+    "shortfalls_m3": {
+      "corning-1-user": 5019.0021342797745,
+      "corning-2-user": 5314.237553943293,
+      "corning-3-user": 7971.356330914936,
+      "corning-4-user": 885.706258990548,
+      "corning-5-user": 590.4708393270323,
+      "corning-6-user": 2361.8833573081292,
+      "corning-7-user": 3542.825035962194,
+      "corning-8-user": 4698.52052733361
+    },
+    "stage_levels": [
+      0.7656861748702253,
+      0.8378702371520493
+    ]
+  },
+  "cutoff_rad_per_s": 0.003,
+  "demand_scale": 1.0,
+  "determinism": {
+    "l2_between_runs": 0.0,
+    "same_ratios": true,
+    "tie_break_cost": 93.8492053606388
+  },
+  "farkas": {
+    "never_filled": {
+      "corning-3-user": {
+        "full": {
+          "bounds": [
+            [
+              "corning-8-user block 6",
+              "lower",
+              0.22753272794839818
+            ],
+            [
+              "corning-7-user block 1",
+              "lower",
+              0.005224481430223462
+            ],
+            [
+              "corning-7-user block 6",
+              "lower",
+              0.4073290848601814
+            ],
+            [
+              "corning-6-user block 3",
+              "lower",
+              0.005116853195689809
+            ],
+            [
+              "corning-5-user block 6",
+              "lower",
+              0.41433950302032807
+            ],
+            [
+              "corning-4-user block 6",
+              "lower",
+              0.040083076004753804
+            ],
+            [
+              "corning-2-user block 6",
+              "lower",
+              0.008786581999943088
+            ],
+            [
+              "corning-1-user block 0",
+              "lower",
+              0.08493176910600148
+            ],
+            [
+              "corning-1-user block 6",
+              "lower",
+              0.008786581999943088
+            ],
+            [
+              "corning-8-user block 0",
+              "upper",
+              0.632694499187752
+            ],
+            [
+              "corning-8-user block 4",
+              "upper",
+              0.0333650226221558
+            ],
+            [
+              "corning-7-user block 0",
+              "upper",
+              0.6195561893738321
+            ],
+            [
+              "corning-6-user block 0",
+              "upper",
+              0.6130620863776193
+            ],
+            [
+              "corning-5-user block 0",
+              "upper",
+              0.6157316897377687
+            ],
+            [
+              "corning-4-user block 0",
+              "upper",
+              0.5802258888002905
+            ],
+            [
+              "corning-3-user block 0",
+              "upper",
+              0.5409339692431261
+            ],
+            [
+              "corning-3-user block 1",
+              "upper",
+              0.018095516557394407
+            ],
+            [
+              "corning-3-user block 7",
+              "upper",
+              0.46717926909108004
+            ],
+            [
+              "corning-2-user block 0",
+              "upper",
+              0.3761383941191568
+            ]
+          ],
+          "exact_vertex": false,
+          "families": {
+            "C2 delivered flow non-negative": 29,
+            "C5 gate flow inside the reach's conveyance": 1,
+            "C5' command inside the linear model's range": 2,
+            "C8 source availability": 6,
+            "request corning-3-user": 1
+          },
+          "found": true,
+          "indispensable": [
+            "C5' command inside the linear model's range",
+            "C8 source availability"
+          ],
+          "margin": 0.9999999999983153,
+          "minimal": true,
+          "rows": [
+            [
+              "C2 delivered flow non-negative",
+              314,
+              0.005719308984230235
+            ],
+            [
+              "C2 delivered flow non-negative",
+              315,
+              0.021231646274775598
+            ],
+            [
+              "C2 delivered flow non-negative",
+              342,
+              0.10944208453255379
+            ],
+            [
+              "C2 delivered flow non-negative",
+              539,
+              0.01841148819778913
+            ],
+            [
+              "C2 delivered flow non-negative",
+              551,
+              0.035594225380203424
+            ],
+            [
+              "C2 delivered flow non-negative",
+              581,
+              0.06872979585560524
+            ],
+            [
+              "C2 delivered flow non-negative",
+              582,
+              0.7946206741074145
+            ],
+            [
+              "C2 delivered flow non-negative",
+              763,
+              0.0366464867929383
+            ],
+            [
+              "C2 delivered flow non-negative",
+              777,
+              0.08836905738168939
+            ],
+            [
+              "C2 delivered flow non-negative",
+              792,
+              0.1267189170869353
+            ],
+            [
+              "C2 delivered flow non-negative",
+              807,
+              0.75964276480014
+            ],
+            [
+              "C2 delivered flow non-negative",
+              822,
+              0.09662359774407836
+            ],
+            [
+              "C2 delivered flow non-negative",
+              1004,
+              0.1838666745498684
+            ],
+            [
+              "C2 delivered flow non-negative",
+              1017,
+              0.07315425774975003
+            ],
+            [
+              "C2 delivered flow non-negative",
+              1032,
+              0.8973208517098731
+            ],
+            [
+              "C2 delivered flow non-negative",
+              1047,
+              0.08966894295420774
+            ],
+            [
+              "C2 delivered flow non-negative",
+              1062,
+              0.780948120990603
+            ],
+            [
+              "C2 delivered flow non-negative",
+              1256,
+              0.07370010930575045
+            ],
+            [
+              "C2 delivered flow non-negative",
+              1257,
+              0.027697817333468728
+            ],
+            [
+              "C2 delivered flow non-negative",
+              1482,
+              0.534455515249195
+            ],
+            [
+              "C2 delivered flow non-negative",
+              1483,
+              0.5157570816421958
+            ],
+            [
+              "C2 delivered flow non-negative",
+              1512,
+              0.9617609977865593
+            ],
+            [
+              "C2 delivered flow non-negative",
+              1527,
+              0.03364363467564404
+            ],
+            [
+              "C2 delivered flow non-negative",
+              1542,
+              0.8381734798439289
+            ],
+            [
+              "C2 delivered flow non-negative",
+              1722,
+              0.5344555152491947
+            ],
+            [
+              "C2 delivered flow non-negative",
+              1723,
+              0.515757081642196
+            ],
+            [
+              "C2 delivered flow non-negative",
+              1752,
+              0.9617609977865593
+            ],
+            [
+              "C2 delivered flow non-negative",
+              1767,
+              0.03364363467564404
+            ],
+            [
+              "C2 delivered flow non-negative",
+              1782,
+              0.8381734798439289
+            ],
+            [
+              "C5 gate flow inside the reach's conveyance",
+              369,
+              0.011753099051317446
+            ],
+            [
+              "C5' command inside the linear model's range",
+              1,
+              0.0012617931947933895
+            ],
+            [
+              "C5' command inside the linear model's range",
+              2108,
+              0.16670056285968907
+            ],
+            [
+              "C8 source availability",
+              38,
+              0.2728977523771393
+            ],
+            [
+              "C8 source availability",
+              44,
+              0.7884181991169392
+            ],
+            [
+              "C8 source availability",
+              72,
+              0.8192250784594278
+            ],
+            [
+              "C8 source availability",
+              73,
+              0.15860777667437487
+            ],
+            [
+              "C8 source availability",
+              101,
+              0.06872979585560524
+            ],
+            [
+              "C8 source availability",
+              102,
+              0.7946206741074145
+            ],
+            [
+              "request corning-3-user",
+              0,
+              17.659511914524124
+            ]
+          ],
+          "size": 58,
+          "source_rows_outside_restriction": 0,
+          "valid": true
+        },
+        "order_only": {
+          "found": false
+        }
+      }
+    },
+    "not_all_filled": {
+      "bounds": [],
+      "exact_vertex": false,
+      "families": {
+        "C8 source availability": 8,
+        "request corning-1-user": 1,
+        "request corning-2-user": 1,
+        "request corning-3-user": 1,
+        "request corning-4-user": 1,
+        "request corning-5-user": 1,
+        "request corning-6-user": 1,
+        "request corning-7-user": 1,
+        "request corning-8-user": 1
+      },
+      "found": true,
+      "indispensable": [
+        "C8 source availability"
+      ],
+      "margin": 0.9999999999999998,
+      "minimal": true,
+      "rows": [
+        [
+          "C8 source availability",
+          "before",
+          0.009407803701902756
+        ],
+        [
+          "C8 source availability",
+          42,
+          0.003722785335354928
+        ],
+        [
+          "C8 source availability",
+          44,
+          0.04747744533504749
+        ],
+        [
+          "C8 source availability",
+          72,
+          0.05604753160601865
+        ],
+        [
+          "C8 source availability",
+          87,
+          0.006445001667447118
+        ],
+        [
+          "C8 source availability",
+          102,
+          0.04806964678635603
+        ],
+        [
+          "C8 source availability",
+          105,
+          0.004023216846170235
+        ],
+        [
+          "C8 source availability",
+          "after",
+          0.3205009331570264
+        ],
+        [
+          "request corning-8-user",
+          0,
+          0.9569504563494546
+        ],
+        [
+          "request corning-7-user",
+          0,
+          0.499278498964933
+        ],
+        [
+          "request corning-6-user",
+          0,
+          0.3328523326432886
+        ],
+        [
+          "request corning-5-user",
+          0,
+          0.08321308316082214
+        ],
+        [
+          "request corning-4-user",
+          0,
+          0.12481962474123323
+        ],
+        [
+          "request corning-3-user",
+          0,
+          1.1233766226710993
+        ],
+        [
+          "request corning-2-user",
+          0,
+          0.7489177484473993
+        ],
+        [
+          "request corning-1-user",
+          0,
+          0.7073112068669882
+        ]
+      ],
+      "size": 16,
+      "source_rows_outside_restriction": 2,
+      "valid": true
+    },
+    "not_all_filled_order_only": {
+      "bounds": [],
+      "exact_vertex": false,
+      "families": {
+        "C8 source availability": 8,
+        "request corning-1-user": 1,
+        "request corning-2-user": 1,
+        "request corning-3-user": 1,
+        "request corning-4-user": 1,
+        "request corning-5-user": 1,
+        "request corning-6-user": 1,
+        "request corning-7-user": 1,
+        "request corning-8-user": 1
+      },
+      "found": true,
+      "indispensable": [
+        "C8 source availability"
+      ],
+      "margin": 0.9999999999999659,
+      "minimal": true,
+      "rows": [
+        [
+          "C8 source availability",
+          "before",
+          0.009407803701902775
+        ],
+        [
+          "C8 source availability",
+          42,
+          0.003722785335354836
+        ],
+        [
+          "C8 source availability",
+          44,
+          0.04747744533504764
+        ],
+        [
+          "C8 source availability",
+          72,
+          0.05604753160601787
+        ],
+        [
+          "C8 source availability",
+          87,
+          0.006445001667446016
+        ],
+        [
+          "C8 source availability",
+          102,
+          0.04806964678635764
+        ],
+        [
+          "C8 source availability",
+          105,
+          0.00402321684616939
+        ],
+        [
+          "C8 source availability",
+          "after",
+          0.3205009331570296
+        ],
+        [
+          "request corning-8-user",
+          0,
+          0.9569504563494546
+        ],
+        [
+          "request corning-7-user",
+          0,
+          0.49927849896493265
+        ],
+        [
+          "request corning-6-user",
+          0,
+          0.33285233264328995
+        ],
+        [
+          "request corning-5-user",
+          0,
+          0.08321308316081913
+        ],
+        [
+          "request corning-4-user",
+          0,
+          0.12481962474123316
+        ],
+        [
+          "request corning-3-user",
+          0,
+          1.123376622671097
+        ],
+        [
+          "request corning-2-user",
+          0,
+          0.7489177484473913
+        ],
+        [
+          "request corning-1-user",
+          0,
+          0.7073112068669789
+        ]
+      ],
+      "size": 16,
+      "source_rows_outside_restriction": 2,
+      "valid": true
+    }
+  },
+  "filter_order": 3,
+  "fraction": 0.45,
+  "frozen_settings": {
+    "announce_blocks": 1,
+    "band_area": "backwater",
+    "band_tolerance_m": 0.15,
+    "blocks": 8,
+    "conveyance_efficiency": 1.0,
+    "demand_floor_m3": 1.0,
+    "gamma_delivery": 0.0,
+    "gate_head_m": 0.1,
+    "lead_blocks": 2,
+    "outlet_headroom": 1.5,
+    "ratio_cap": 1.0,
+    "source_ramp_steps": 15,
+    "travel_fraction": 0.25,
+    "warm_up_steps": 15
+  },
+  "gate_head_m": 0.1,
+  "horizon_steps": 240,
+  "label": "kappa200",
+  "outlet_headroom": 2.0,
+  "overshoot": 0.0,
+  "scenario": {
+    "announced_block": 1,
+    "band_tolerance_m": 0.15,
+    "capacity_m3_s": [
+      8.693269807966676,
+      8.693269807966676,
+      12.517971661166069,
+      14.371160852613546,
+      14.371160852613546,
+      18.976660097816627,
+      18.976660097816627,
+      18.976660097816627
+    ],
+    "demand_m3": 138600.0,
+    "demand_scale": 1.0,
+    "gate_capacity_m3_s": [
+      7.689920428717063,
+      7.689920428717063,
+      10.765888600203889,
+      10.765888600203889,
+      13.756413211371632,
+      13.756413211371632,
+      13.756413211371632,
+      null
+    ],
+    "max_order_m3_s": [
+      4.6,
+      2.4,
+      1.6,
+      0.4,
+      0.6,
+      5.4,
+      3.6,
+      3.4
+    ],
+    "outlet_headroom": 2.0,
+    "row_counts": {
+      "C2 delivered flow non-negative": 1920,
+      "C3 volume budget": 8,
+      "C5 gate flow inside the reach's conveyance": 3840,
+      "C5' command inside the linear model's range": 3840,
+      "C6 gate travel rate": 3824,
+      "C7 level inside its band": 3616,
+      "C8 source availability": 92,
+      "C9 pool storage between empty and full": 144,
+      "C9' storage agrees with the level": 144
+    },
+    "rows": 17428,
+    "variables": 64
+  },
+  "schedule_exists": true,
+  "settle_margin_steps": 120,
+  "shortfall_split": {
+    "lower_B4": 0.7656861311995962,
+    "lower_B4_margin": 1e-08,
+    "lower_B4_verified": true,
+    "proved_gap": 0.015093074875010992,
+    "seconds": 4.825,
+    "upper_M0": 0.7807792060746072,
+    "upper_M0_finite": true
+  },
+  "source_m3_s": 4.95,
+  "users": [
+    "corning-8-user",
+    "corning-7-user",
+    "corning-6-user",
+    "corning-5-user",
+    "corning-4-user",
+    "corning-3-user",
+    "corning-2-user",
+    "corning-1-user"
+  ],
+  "variants": {
+    "B1": {
+      "detail": {
+        "first_pick_worst": 0.6172294651622148,
+        "norm": "L1",
+        "optimal_set": "one-norm distance to the target at most 34.2853177907",
+        "optimum_slack_factor": 1.0,
+        "selection": "the lexicographically fairest of the criterion's optima",
+        "target": "zero deviation",
+        "worst_range": [
+          0.5918418643975448,
+          0.6995510396432506
+        ]
+      },
+      "feasible": true,
+      "fulfilled": false,
+      "n_programmes": 34,
+      "name": "ordering as usual",
+      "ratios": {
+        "corning-1-user": 0.6995500396432507,
+        "corning-2-user": 0.6995500396432506,
+        "corning-3-user": 0.6995500396432506,
+        "corning-4-user": 0.6995500396432508,
+        "corning-5-user": 0.7088766836742608,
+        "corning-6-user": 0.7971859784890412,
+        "corning-7-user": 0.9285704283730658,
+        "corning-8-user": 0.9337771091325453
+      },
+      "seconds": 26.03,
+      "spread": 0.09765371537213371,
+      "status": "solved",
+      "total": 6.166610358241916,
+      "worst": 0.6995500396432506
+    },
+    "B2": {
+      "detail": {
+        "blocks_early": 1,
+        "distance_from_shifted": 14.242198603879578,
+        "first_pick_worst": 0.6341265317092627,
+        "optimal_set": "one-norm distance to the target at most 14.2421987473",
+        "optimum_slack_factor": 1.0,
+        "selection": "the lexicographically fairest of the criterion's optima",
+        "shift_changed_the_target": true,
+        "shifted": "B1",
+        "worst_range": [
+          0.6283493225864475,
+          0.6712154268818774
+        ]
+      },
+      "feasible": true,
+      "fulfilled": false,
+      "n_programmes": 67,
+      "name": "the same order, one block sooner",
+      "ratios": {
+        "corning-1-user": 0.6778878136659997,
+        "corning-2-user": 0.6712154268818773,
+        "corning-3-user": 0.6712154268818773,
+        "corning-4-user": 0.6712154268818773,
+        "corning-5-user": 0.6712154268818774,
+        "corning-6-user": 0.9748439816172938,
+        "corning-7-user": 0.8723878801966702,
+        "corning-8-user": 0.9743939154369159
+      },
+      "seconds": 20.956,
+      "spread": 0.13307195445631748,
+      "status": "solved",
+      "total": 6.1843752984443885,
+      "worst": 0.6712154268818773
+    },
+    "B3": {
+      "detail": {
+        "first_pick_worst": 0.5287796522064689,
+        "optimal_set": "weighted sum of the fractions at least 6.96819889536",
+        "optimum_slack_factor": 1.0,
+        "selection": "the lexicographically fairest of the criterion's optima",
+        "worst_range": [
+          0.5287788873783381,
+          0.5287925869050851
+        ]
+      },
+      "feasible": true,
+      "fulfilled": false,
+      "n_programmes": 45,
+      "name": "utilitarian",
+      "ratios": {
+        "corning-1-user": 0.9831388782145427,
+        "corning-2-user": 0.7198398006821654,
+        "corning-3-user": 0.528792586905086,
+        "corning-4-user": 1.0,
+        "corning-5-user": 1.0,
+        "corning-6-user": 1.0,
+        "corning-7-user": 1.0,
+        "corning-8-user": 0.7364276295584002
+      },
+      "seconds": 28.485,
+      "spread": 0.17219326546916958,
+      "status": "solved",
+      "total": 6.968198895360194,
+      "worst": 0.528792586905086
+    },
+    "B4": {
+      "detail": {
+        "accuracy_bound": 9e-06,
+        "refined": true,
+        "stage_levels": [
+          0.7656861748702253,
+          0.8378702371520493
+        ],
+        "stage_saturated": [
+          [
+            "corning-7-user",
+            "corning-6-user",
+            "corning-5-user",
+            "corning-4-user",
+            "corning-3-user",
+            "corning-2-user",
+            "corning-1-user"
+          ],
+          [
+            "corning-8-user"
+          ]
+        ],
+        "tie_break_cost": 93.8492053606388
+      },
+      "feasible": true,
+      "fulfilled": false,
+      "n_programmes": 12,
+      "name": "lexicographic max-min",
+      "ratios": {
+        "corning-1-user": 0.7656851748702252,
+        "corning-2-user": 0.7656851748702251,
+        "corning-3-user": 0.7656851748702251,
+        "corning-4-user": 0.7656851748702254,
+        "corning-5-user": 0.7656851748702254,
+        "corning-6-user": 0.7656851748702252,
+        "corning-7-user": 0.7656851748702252,
+        "corning-8-user": 0.8378740197607453
+      },
+      "seconds": 11.99,
+      "spread": 0.023874216376666462,
+      "status": "solved",
+      "total": 6.197670243852322,
+      "worst": 0.7656851748702251
+    },
+    "B5": {
+      "detail": {
+        "certified_width": 8.532462626963111e-07,
+        "converged": true,
+        "corrections": 41,
+        "criterion": "population standard deviation of rho, before the cap",
+        "first_pick_worst": 0.7599077491677917,
+        "frank_wolfe_programmes": 42,
+        "gap": 2.747057756513323e-08,
+        "iterations": 42,
+        "method": "fully corrective Frank-Wolfe, exact line search as fallback",
+        "optimal_set": "rho of the least-spread shape, at any common level",
+        "optimum_slack_factor": 1.0,
+        "over_delivered": [],
+        "schedules_mixed": 42,
+        "selection": "the lexicographically fairest of the criterion's optima",
+        "sigma_bounds": [
+          0.01609725746069138,
+          0.016098110706954077
+        ],
+        "sigma_tol": 1e-06,
+        "worst_range": [
+          0.7599068958392161,
+          0.7599109718539648
+        ]
+      },
+      "feasible": true,
+      "fulfilled": false,
+      "n_programmes": 95,
+      "name": "least spread of fractions",
+      "ratios": {
+        "corning-1-user": 0.7685047573156447,
+        "corning-2-user": 0.7676451730358986,
+        "corning-3-user": 0.7599109718539647,
+        "corning-4-user": 0.7841616635219611,
+        "corning-5-user": 0.7846763117757285,
+        "corning-6-user": 0.7916010030717227,
+        "corning-7-user": 0.7965726686105973,
+        "corning-8-user": 0.8118436859617073
+      },
+      "seconds": 57.895,
+      "spread": 0.016098110706954095,
+      "status": "solved",
+      "total": 6.264916235147225,
+      "worst": 0.7599109718539647
+    },
+    "M0": {
+      "detail": {
+        "accuracy_bound": 8e-06,
+        "kept": "C1-C4 and C8; no reach, gate, level, storage or control law",
+        "n_rows": 2020,
+        "stage_levels": [
+          0.7807792060746067
+        ],
+        "stage_saturated": [
+          [
+            "corning-8-user",
+            "corning-7-user",
+            "corning-6-user",
+            "corning-5-user",
+            "corning-4-user",
+            "corning-3-user",
+            "corning-2-user",
+            "corning-1-user"
+          ]
+        ]
+      },
+      "feasible": true,
+      "fulfilled": false,
+      "n_programmes": 9,
+      "name": "schedule and source only, an upper bound on M1",
+      "ratios": {
+        "corning-1-user": 0.7807792060746066,
+        "corning-2-user": 0.7807792060746067,
+        "corning-3-user": 0.7807792060746066,
+        "corning-4-user": 0.7807792060746066,
+        "corning-5-user": 0.7807792060746068,
+        "corning-6-user": 0.7807792060746067,
+        "corning-7-user": 0.7807792060746067,
+        "corning-8-user": 0.7807792060746066
+      },
+      "seconds": 0.155,
+      "spread": 1.0385185452638061e-16,
+      "status": "solved",
+      "total": 6.246233648596853,
+      "worst": 0.7807792060746066
+    }
+  }
+}

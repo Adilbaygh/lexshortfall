@@ -1,0 +1,16 @@
+percent,fulfilled,short,worst_user,worst_ratio,impossible,binding,digest
+100,1,0,corning-2-user,1,,,9bddf8f767b7d55f0def6dc46c1416598e641eb32803913cc811b5f249ab6653
+95,0,8,corning-8-user,0.9798085086,,C8 source availability,fe838d8465933a7e0452da247739d81fac5745587fefa32fe5306041f3e978c8
+90,0,8,corning-1-user,0.9596170172,,C8 source availability,8b8572f9fc4fec04c86a56c5f187a95c9f0bc59424ab5353daf0005abc73ff42
+85,0,8,corning-7-user,0.9394255258,,C8 source availability,effceae1aaded1b7ca51efc191f755c6ab52f5a320c08e1b27bff0d4edc79a5b
+80,0,8,corning-2-user,0.9192340344,,C8 source availability,352961f83088bb8dbe79828d39c0b30b5439375a72e6d6e2eb43703d6b69527e
+75,0,8,corning-2-user,0.899042543,,C8 source availability,d06dd15241a0e95efb04bc4fa8f28db3d1f19b245ea514c5536aa365b3d134b4
+70,0,8,corning-2-user,0.8788510516,,C8 source availability,2a214e358f01b65e6d16a2b92d743647a794c8f2374eaddec44a9f8f0a04eaf8
+65,0,8,corning-2-user,0.8468871823,,C8 source availability,4d118e24ab14ff07b290af4e44f9bf433689a52f5e11224caf8b7df2be123a84
+60,0,8,corning-2-user,0.8096516991,,C8 source availability,36a71434b02369e35def266b87782a73c7cfd2c27cd2d9e05fb7ca57cac78834
+55,0,8,corning-2-user,0.7700305323,corning-3-user,C8 source availability,3fb794309fcc5fdb78f34d28c44e3975c46207b27c76c91e427ac1e494902603
+50,0,7,corning-1-user,0.7288587796,corning-1-user corning-2-user corning-3-user,C8 source availability,266d2e09f2c2793a9e2b8f2bb151868427a20b0db4744755e9f5a9aa1787199f
+45,0,7,corning-1-user,0.6837966994,corning-1-user corning-2-user corning-3-user,C8 source availability,4b2545c6a671ad0a0efcf04928d8b1cc46d74c6eb98056121a127b93125501b7
+40,0,8,,,,C2 delivered flow non-negative C8 source availability,ab5145c085484cc5e72721490fbcd0056860d02ca07566ec49eb040ee37e4a38
+35,0,8,,,,C2 delivered flow non-negative C8 source availability,d9b9b3a5bedbffd841b9393ecf357c5c5c6d1b603da83f318f653f00fa76725a
+30,0,8,,,,C2 delivered flow non-negative C8 source availability,5d751c4a32ee0dc120600ce84a40b2358e7547625bc83fbfdad18a02e7322f11

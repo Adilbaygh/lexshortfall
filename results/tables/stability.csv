@@ -1,0 +1,4 @@
+label,filter_order,cutoff_rad_per_s,states,spectral_radius,slowest_time_constant_min,free_response_mismatch,pool_pole_modulus_max
+main,3,0.003,552,0.9998474275,6553.76017,0,0.6796106104
+order4,4,0.003,592,1.010143765,inf,0,0.6796106104
+cut2e3,3,0.002,600,0.999879689,8311.292496,0,0.6796106104

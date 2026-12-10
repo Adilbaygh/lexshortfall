@@ -1,0 +1,105 @@
+# Allowlist .gitignore.
+#
+# Rule: deny everything, then re-include named public paths. A denylist
+# leaks the manuscript the first time somebody adds a file, and a leak in a
+# public history cannot be undone by deleting the file later.
+#
+# Anything not named below is private. To publish a new file, add one line
+# here and re-run the split audit.
+
+/*
+
+# --- public root files ---------------------------------------------------
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/CITATION.cff
+!/LICENSE
+!/LICENSE-DATA
+!/pyproject.toml
+!/requirements.txt
+!/requirements-lock.txt
+
+# --- public directories --------------------------------------------------
+!/src/
+!/DATA/
+!/results/
+!/tests/
+
+# --- scripts: only named computation scripts are published ---------------
+!/scripts/
+/scripts/*
+!/scripts/record_environment.py
+!/scripts/build_data.py
+!/scripts/run_experiments.py
+!/scripts/make_figures.py
+!/scripts/make_tables.py
+!/scripts/check_submission.py
+
+# Checks that re-derive or measure what the archive and the article rely
+# on. Each prints its answer, and none of them reads a private path:
+# check_source_ceiling holds every archived M0 level against the line its
+# filter predicts; check_digests re-derives every archived digest;
+# check_tie_break measures how much the final tie-break stage decides;
+# check_baseline_optima how far each alternative's worst-off user moves
+# across its own optima; check_duals which stage's prices the report
+# quotes; check_storage_band how wide the reconciliation band C9' has to
+# be; check_one_at_a_time why the elastic search relaxes the families
+# together rather than one at a time; check_two_sided the converse bounds
+# on the gap; check_stability whether the closed loop is stable and how
+# much the extraction horizon of the control law matters; check_volume
+# how much water each alternative counts as service against its ceiling;
+# check_tail whether the leximin schedules keep the canal inside its limits
+# after the horizon; check_warm_up whether their levels stay inside the band
+# in the steps that C11 leaves free; and check_minimality which archived
+# Farkas certificates have an irreducible support.
+!/scripts/check_one_at_a_time.py
+!/scripts/check_tie_break.py
+!/scripts/check_duals.py
+!/scripts/check_digests.py
+!/scripts/check_storage_band.py
+!/scripts/check_baseline_optima.py
+!/scripts/check_source_ceiling.py
+!/scripts/check_two_sided.py
+!/scripts/check_stability.py
+!/scripts/check_volume.py
+!/scripts/check_tail.py
+!/scripts/check_warm_up.py
+!/scripts/check_minimality.py
+
+# --- never published, wherever they appear -------------------------------
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+*.docx
+*.doc
+*.tex
+*.bib
+*.bbl
+*.aux
+*.synctex.gz
+*.zip
+*.pdf
+*.eps
+.env
+*.key
+*.pem
+*.p12
+secrets.*
+
+# --- the one published exception: figures are computation output ---------
+# The PDF is the vector figure the manuscript includes; the PNG at 600 dpi
+# is the raster copy for a submission system that asks for one;
+# captions.md holds each caption in the wording the manuscript uses, beside
+# the code that drew the figure so the two cannot drift.
+!/results/figures/*.png
+!/results/figures/*.pdf
+!/results/figures/captions.md
+
+# The generated LaTeX tables are deliberately NOT published: *.tex is the
+# manuscript's own extension and the manuscript is not public until it is
+# accepted. Nothing is lost - the tables are derived from published CSVs by
+# a published script, so anyone can rebuild them with one command. The
+# Markdown copies are published, and carry the same numbers.

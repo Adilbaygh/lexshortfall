@@ -1,0 +1,16 @@
+percent,fulfilled,short,worst_user,worst_ratio,impossible,binding,digest
+100,1,0,corning-4-user,1,,,66c4a9a52d3f825492193a54639f21cc9ab4b2813a5bb50ebc88a338a91722bb
+95,0,8,corning-1-user,0.9800708369,,C8 source availability,32501d10b811c4542b46e5fe9bec10375b931e7d2ab4d09c39b67e95747fe421
+90,0,8,corning-1-user,0.9601416738,,C8 source availability,94c31ff517a74610a98a8cd18d887d13f439d31ad79048a70396e0b79556315d
+85,0,8,corning-4-user,0.9402125107,,C8 source availability,414d24ff97f21d7a495cacfe8d93c8de2cae7a82aa51a2536f9097f0e234f884
+80,0,8,corning-1-user,0.9202833477,,C8 source availability,1026b37903438e4f2bcb30d793ad19858a704ddd6c2dc114c9437488126596ac
+75,0,8,corning-4-user,0.9003541846,,C8 source availability,55c827f9af578535b665d12fc6f65359035c93f3592e9b1fd6b33548045563b9
+70,0,8,corning-6-user,0.8804250215,,C8 source availability,b57ba0b2178c727ed5401ddbe693af74d1a231010ab73b28ea2079107262baaa
+65,0,8,corning-2-user,0.8604958584,,C8 source availability,8d8224d805ebb03aa33ff886b3ab20ad479cc0a9636e05869a01cc65cef35dde
+60,0,8,corning-5-user,0.8405666953,,C8 source availability,e5d2d38537da83da1e70760eaf61c614b4296b71b90f9ba4aaeeab7798c7ea36
+55,0,8,corning-1-user,0.8206375322,,C8 source availability,a3070bc215d45b61271bde8b33087f9ed858d6df8647601ce38207d31a899bc5
+50,0,8,corning-1-user,0.7870752778,corning-3-user,C8 source availability,316db3f361da5c1a34aa594fa160fe0fa6cf2708a33fb7dbecaab9a58728f29c
+45,0,8,corning-2-user,0.7500391434,corning-1-user corning-2-user corning-3-user,C8 source availability,4248989225cbe45a373756583a97475c61f35d22179de9aa916b34c5660dee7c
+40,0,8,corning-2-user,0.7122089411,corning-1-user corning-2-user corning-3-user,C8 source availability,f71ab807b534f29a2707e4ea89d452e54a70d9ed8029bdd9527468a0efd9aa64
+35,0,7,corning-2-user,0.6530774349,corning-1-user corning-2-user corning-3-user corning-4-user,C8 source availability,b035b0115b449d531b6a3f9cf41da2815a9dc93ff0bf334cf93c40eba777ba2c
+30,0,8,,,,C2 delivered flow non-negative C8 source availability,0598cd236ddb090992dcc876dd88d4178e2f967221c0ce2cc8df4d5caf0fa931

@@ -1,0 +1,43 @@
+{
+  "discretisation": {
+    "dt_block_s": 900.0,
+    "dt_plant_s": 60.0,
+    "settle_margin_steps": 120,
+    "steps_per_block": 15
+  },
+  "git_commit": "0b300af908920f9f000b0d4fdd56d357f41f7251",
+  "package_version": "1.0.0",
+  "packages": {
+    "highspy": "not installed",
+    "matplotlib": "3.11.1",
+    "numpy": "2.5.3",
+    "pytest": "9.1.1",
+    "scipy": "1.18.1"
+  },
+  "platform": {
+    "machine": "AMD64",
+    "processor": "AMD64 Family 23 Model 104 Stepping 1, AuthenticAMD",
+    "release": "10",
+    "system": "Windows",
+    "version": "10.0.19045"
+  },
+  "python": {
+    "build": "tags/v3.13.5:6cb20a2 Jun 11 2025 16:15:46",
+    "implementation": "CPython",
+    "version": "3.13.5"
+  },
+  "recorded_utc": "2026-12-08T20:45:05Z",
+  "solver": {
+    "eps_feas": 1e-09,
+    "eps_sat": 1e-06,
+    "method": "highs",
+    "options": {
+      "disp": false,
+      "dual_feasibility_tolerance": 1e-09,
+      "presolve": true,
+      "primal_feasibility_tolerance": 1e-09,
+      "time_limit": 600.0
+    },
+    "threads": "not set (solver default)"
+  }
+}

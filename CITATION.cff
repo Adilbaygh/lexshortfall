@@ -1,0 +1,60 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "LexShortfall: decomposing the worst-off user's water shortfall in an automated irrigation canal by linear programming"
+type: software
+# The first release of this package. Its release date and its DOI are added
+# when it is deposited on Zenodo.
+version: "1.0.0"
+abstract: >-
+  A reproducibility package for a study of fair water sharing on an
+  automated irrigation canal. Fairness is measured on the volume a user
+  actually receives within the agreed window after the low-pass filter of
+  the existing control layer, not on the volume that was scheduled:
+  schedules are reshaped before the filter, and the delivered fractions,
+  capped at one, are maximised lexicographically under the canal dynamics,
+  the gate and level limits and the water available at the source. Nested
+  relaxations bound the worst-off level with solver-independent verified
+  bounds and split its shortfall into what the water, the filter, the canal
+  and the control law take; every statement that requests cannot be filled
+  carries a Farkas certificate checked in exact rational arithmetic. The
+  package contains the library, the computation scripts and the checks
+  that re-derive what the archive holds, the test suite, the model inputs
+  with their provenance, and the complete result archive with its
+  provenance record, tables and figures.
+authors:
+  # Single author, by the author's decision of 2026-12-08: the package is
+  # cited under the same name as the article it reproduces. Do not add to
+  # or complete this list automatically. Anyone who helped without being an
+  # author belongs in the Zenodo record's Contributors field, which does not
+  # enter the citation.
+  #
+  # The identifier passed the ISO 7064 MOD 11-2 check digit and the name on
+  # the public ORCID record was compared with it, because a well-formed
+  # identifier can still belong to someone else.
+  #
+  # No e-mail address here, deliberately: CFF allows one and does not
+  # require it, and this file becomes public when the repository does. The
+  # article publishes the address the author chose.
+  - family-names: "Kudaybergenov"
+    given-names: "Adilbay"
+    orcid: "https://orcid.org/0000-0002-2630-5182"
+    affiliation: "Department of Information Systems and Technologies, Karakalpak State University named after Berdakh"
+    address: "1 Ch. Abdirov St."
+    city: "Nukus"
+    post-code: "230112"
+    country: "UZ"
+license:
+  # Two licences, because the repository holds two kinds of thing: the code
+  # is MIT, and the inputs and results are CC BY 4.0 - the licence of the
+  # published canal geometry they are derived from. See LICENSE and
+  # LICENSE-DATA.
+  - MIT
+  - CC-BY-4.0
+repository-code: "https://github.com/Adilbaygh/lexshortfall"
+keywords:
+  - irrigation canal control
+  - lexicographic max-min fairness
+  - water delivery scheduling
+  - linear programming
+  - Farkas certificate
+  - low-pass filter

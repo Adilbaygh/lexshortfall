@@ -1,0 +1,16 @@
+percent,fulfilled,short,worst_user,worst_ratio,impossible,binding,digest
+100,1,0,corning-2-user,1,,,dc8d1bb47ff14c77444d3c1476fc86462fec9f13e5497eff3ab3a5724817e3d1
+95,0,8,corning-4-user,0.9800708369,,C8 source availability,4a70420e47c7298633367c0269974e3d99e065c45f2e89c038dfe45a5a809370
+90,0,8,corning-1-user,0.9601416738,,C8 source availability,44dc068a0de87f7f777abbb0a3acd7b4e71041f48547c4d483ca842542e4caa9
+85,0,8,corning-2-user,0.9402125107,,C8 source availability,e9e9a6cf3c8e8bdf4fd800750dec9aa719880cd74c501972abb6b67306d51fe2
+80,0,8,corning-4-user,0.9202833477,,C8 source availability,a3588a8424e8fc77370b3bef79a40ba6138d3840efe21fea88548eaee0579c95
+75,0,8,corning-7-user,0.9003541846,,C8 source availability,2acaa84064673b1b720de9f4dcaeedc295f8505e96c88c8dd5c27a95ac60b510
+70,0,8,corning-4-user,0.8804250215,,C8 source availability,453466d1689b4ffc0d8747506b9b05919cf698df2920324e8d32a0c5602f55a3
+65,0,8,corning-1-user,0.8604958584,,C8 source availability,8ecb0d2aa81d17c2518b2093fb8fc7ce963e17981dc8bb5136e0fffe94025cc6
+60,0,8,corning-1-user,0.8405666953,,C8 source availability,37d4eace5d3301a641c95d3b18c4e9f29f144b7c257d62f56284548af7eee16d
+55,0,8,corning-4-user,0.8206375322,,C8 source availability,e1af99223fdca7ce7d246429e9f0dcd2c0a1f16aca106205d7de1c1bdf28be2d
+50,0,8,corning-7-user,0.7870752778,corning-3-user,C8 source availability,c71bc15a576c9217707d79fe11cb9f312bd4a1ef82d6a24828f2e6a69cc4b59d
+45,0,8,corning-6-user,0.7500391434,corning-1-user corning-2-user corning-3-user,C8 source availability,7be35d0197aac87a614be72c944ae896dd4e2df7550d78ba2bb93f28342ccc70
+40,0,8,corning-2-user,0.7122089411,corning-1-user corning-2-user corning-3-user,C8 source availability,951dbc99fedd511a5567fb5b463d96beba6de4ea2882a62b1fd213c5adfad3fa
+35,0,7,corning-2-user,0.6530774349,corning-1-user corning-2-user corning-3-user corning-4-user,C8 source availability,84f53c91140deafadae79ec9150dc2c82f741f0e88eac1ec5e9e462906e97415
+30,0,8,,,,C2 delivered flow non-negative C8 source availability,870642725dc388b8684e60e84104cf179556e4bdd05f27d7a2c350c20a589602
